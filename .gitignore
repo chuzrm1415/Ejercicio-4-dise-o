@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.serverless/
+.dynamodb/
+*.js.map
+*.d.ts
+.env
+.env.local

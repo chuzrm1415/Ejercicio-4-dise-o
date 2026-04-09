@@ -1,0 +1,25 @@
+{
+  "name": "motorcycle-parts-api",
+  "version": "1.0.0",
+  "description": "Serverless REST API for motorcycle parts",
+  "scripts": {
+    "start": "sls offline start",
+    "deploy": "sls deploy",
+    "build": "tsc",
+    "setup:db": "node scripts/setup-db.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.400.0",
+    "@aws-sdk/lib-dynamodb": "^3.400.0",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.119",
+    "@types/node": "^18.17.0",
+    "@types/uuid": "^9.0.2",
+    "serverless": "^3.35.0",
+    "serverless-dynamodb": "^0.2.58",
+    "serverless-offline": "^13.3.3",
+    "typescript": "^5.1.6"
+  }
+}
